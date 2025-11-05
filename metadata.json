@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Animator",
+  "description": "Edit images with text prompts and bring them to life by generating a short video clip with sound and movement using Gemini.",
+  "requestFramePermissions": []
+}
